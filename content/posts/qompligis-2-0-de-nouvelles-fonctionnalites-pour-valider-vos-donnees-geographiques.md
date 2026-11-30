@@ -1,7 +1,7 @@
 ---
 source: "blog"
 title: "QompliGIS 2.0: New features for validating your geographic data"
-date: "2026-11-19T16:29:35"
+date: "2026-11-30T11:53:24"
 link: "https://oslandia.com/en/2026/11/23/qompligis-2-0-de-nouvelles-fonctionnalites-pour-valider-vos-donnees-geographiques/"
 draft: "false"
 showcase: "planet"
