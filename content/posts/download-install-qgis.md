@@ -12,4 +12,4 @@ languages: ["en_gb"]
 available_languages: ["en_gb"]
 ---
 
-Which QGIS to download on 12 November 2026: 3.44.15 LTR or 4.2.3, the size of each installer, and the install steps for Windows, Mac and Linux.
+Which QGIS to download in December 2026: 3.44.16 LTR or 4.4.0, the size of each installer, and the install steps for Windows, Mac and Linux.
