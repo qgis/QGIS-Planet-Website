@@ -1,7 +1,7 @@
 ---
 source: "blog"
 title: "Churrasco & Coordinates: Lutra at FOSS4G North America 2026 in Sacramento"
-date: "2026-11-24T13:48:07"
+date: "2026-12-01T10:24:13"
 link: "https://www.lutraconsulting.co.uk/blogs/churrasco-coordinates-lutra-at-foss4g-north-america-2026-in-sacramento?utm_source=qgis"
 draft: "false"
 showcase: "planet"

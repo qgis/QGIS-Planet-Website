@@ -1,6 +1,6 @@
 ---
 source: "blog"
-title: "Building Footprint Meaning, Measured on 8,511 Houses, Free Data"
+title: "What Is a Building Footprint? Meaning, Area and Free Data"
 date: "2026-08-23T00:00:00"
 link: "https://terra-lab.ai/blog/what-is-a-building-footprint"
 draft: "false"
