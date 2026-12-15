@@ -328,5 +328,18 @@
       ],
       "main": "en_gb"
     }
+  },
+  {
+    "feed": "https://3cucharadas.cl/feed-geo.xml",
+    "name": "3 Cucharadas (Cristián Labra)",
+    "shortname": "3cucharadas",
+    "is_active": true,
+    "logo": "3cucharadas.png",
+    "languages": {
+      "available": [
+        "en_gb"
+      ],
+      "main": "en_gb"
+    }
   }
 ]
