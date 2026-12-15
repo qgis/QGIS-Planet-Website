@@ -12,4 +12,4 @@ languages: ["en_gb"]
 available_languages: ["en_gb"]
 ---
 
-Tested QGIS raster calculator formulas for NDVI, masks, reclass and slope, plus four traps that silently write wrong numbers without raising an error.
+Tested QGIS raster calculator formulas for NDVI, masks, reclass and slope, plus four traps that write wrong numbers without raising an error.
