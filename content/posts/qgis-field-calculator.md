@@ -1,6 +1,6 @@
 ---
 source: "blog"
-title: "QGIS Field Calculator: 24 Tested Expressions and the Traps"
+title: "QGIS Field Calculator: How to Use It + 24 Tested Expressions"
 date: "2026-11-07T00:00:00"
 link: "https://terra-lab.ai/blog/qgis-field-calculator"
 draft: "false"
@@ -12,4 +12,4 @@ languages: ["en_gb"]
 available_languages: ["en_gb"]
 ---
 
-How to use the QGIS Field Calculator for area, length, CASE WHEN classes, text cleanup and spatial counts, tested on 8,709 buildings with the silent traps.
+How to open and use the QGIS Field Calculator for area, length, IF/CASE WHEN classes, text cleanup and spatial counts: 24 tested examples and silent traps.
