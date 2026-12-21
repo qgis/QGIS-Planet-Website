@@ -1,6 +1,6 @@
 ---
 source: "blog"
-title: "How to Georeference an Image in QGIS: 3 Ways, on a 1947 Map"
+title: "QGIS Georeferencer: How to Georeference an Image, 3 Ways"
 date: "2026-09-23T00:00:00"
 link: "https://terra-lab.ai/blog/georeference-qgis"
 draft: "false"
