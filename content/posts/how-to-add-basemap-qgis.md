@@ -1,6 +1,6 @@
 ---
 source: "blog"
-title: "QGIS Basemaps: How to Add a Basemap (XYZ Tiles, WMS, Plugins)"
+title: "How to Add a Basemap in QGIS: XYZ, WMS, QuickMapServices"
 date: "2026-09-07T00:00:00"
 link: "https://terra-lab.ai/blog/how-to-add-basemap-qgis"
 draft: "false"
