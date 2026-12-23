@@ -12,4 +12,4 @@ languages: ["en_gb"]
 available_languages: ["en_gb"]
 ---
 
-Load imagery in QGIS, draw a zone, and get a georeferenced four-class site plan back in under a minute. The manual route, the AI route, and where each breaks.
+Load imagery in QGIS, draw a zone, and get a georeferenced six-class site plan back in under a minute. The manual route, the AI route, and where each breaks.
