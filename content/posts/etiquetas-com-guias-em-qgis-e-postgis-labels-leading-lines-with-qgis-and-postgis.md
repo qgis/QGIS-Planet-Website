@@ -19,7 +19,7 @@ available_languages: ["en_gb"]
 <p><img alt="Capturar_2" class="size-large wp-image-549 aligncenter" height="436" src="/img/subscribers/alexandre_netos_blog/etiquetas-com-guias-em-qgis-e-postgis-labels-leading-lines-with-qgis-and-postgis/capturar_2-e1420735797114.webp" width="584"/></p>
 <p>I needed some kind of leading lines to connect, whenever necessary, label and feature. I knew another great plugin called “<a href="https://plugins.qgis.org/plugins/EasyCustomLabeling/">Easy Custom Labeling</a>“, by <a href="https://plugins.qgis.org/plugins/author/Regis%2520Haubourg%2520%2528Agence%2520de%2520l%2527eau%2520Adour%2520Garonne%2529/" title="Plugins by Regis Haubourg (Agence de l'eau Adour Garonne)">Regis Haubourg</a>, that did what I needed, but it would create a memory duplicate of the original layer, wish meant that any edition on the original layer wouldn’t be updated in the labels.</p>
 <p>Since the data were stored in a PostgreSQL/Postgis database, I have decided to create a query that would return a layer with leading lines. I used the following query in DB manager:</p>
-<pre class="brush: sql; notranslate">
+<pre class="brush: sql; title: ; notranslate">
 SELECT
   gid,
   label,
