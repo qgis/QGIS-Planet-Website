@@ -1,6 +1,6 @@
 ---
 level: "Small"
-title: "Wojciech Brol WB data"
+title: "WB data"
 logo: "wbdata.pl.png"
 startDate: "2027-01-01"
 endDate: "2028-02-28"
