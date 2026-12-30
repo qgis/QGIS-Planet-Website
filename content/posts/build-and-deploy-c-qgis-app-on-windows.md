@@ -23,7 +23,7 @@ available_languages: ["en_gb"]
 </ol>
 <p>I wasn’t able to use the compiler yet, so I am not 100% sure about 4.</p>
 <p>Now, if you want to build using Qt Creator, it must be started in a proper environment. Adapt this batch to launch Qt Creator:</p>
-<pre class="brush: bash; title: ; notranslate">
+<pre class="brush: bash; notranslate">
 ECHO Setting up QGIS DEV ENV
 
 set PYTHONPATH=
@@ -53,7 +53,7 @@ start "Qt Creator" /B C:\Qt\qtcreator-3.0.1\bin\qtcreator.exe %*
 </ol>
 <h1>Building the application</h1>
 <p>This is what looks like an application project file.</p>
-<pre class="brush: css; title: ; notranslate">
+<pre class="brush: css; notranslate">
 QT += core gui xml
 greaterThan(QT_MAJOR_VERSION, 4): QT += widgets
 TARGET = hfp
@@ -102,7 +102,7 @@ unix {
 <p>With this, you should be able to compile your QGIS application in Qt Creator!</p>
 <p>You can find some coding examples on <a href="https://github.com/qgis/QGIS-Code-Examples">github</a> which are a bit old but still useful to start.</p>
 <p>Now, to get the whole potential of QGIS libs, you must initialize the <a href="http://qgis.org/api/classQgsApplication.html" target="_blank">QgsApplication</a> in your main window class:</p>
-<pre class="brush: cpp; title: ; notranslate">
+<pre class="brush: cpp; notranslate">
 #if defined(Q_WS_WIN)
   QString pluginPath = "c:\\OSGeo4W\\apps\\qgis-dev\\plugins";
   QString prefixPath = "c:\\OSGeo4W\\apps\\qgis-dev\\";
@@ -119,14 +119,14 @@ unix {
 <p>Since QGIS is not to be installed on the target computer, the built app will not be able to find the path declared in previous code.<br/>
 There is probably a better approach, but here is a way to solve this:<br/>
 Change the path to</p>
-<pre class="brush: cpp; title: ; notranslate">
+<pre class="brush: cpp; notranslate">
   QString pluginPath = "c:\\myapp\\qgis\plugins";
   QString prefixPath = "c:\\myapp\\qgis";
 </pre>
 <p>This means you must deploy the app to this exact location: c:\myapp. In this directory, you need to create a qgis folder in which you will copy c:\OSGeo4W\apps\qgis-dev\resources and c:\OSGeo4W\apps\qgis-dev\plugins.</p>
 <p>Besides, this you will need to copy some DLLs to be able to run the applications. You might want to use the <a href="http://www.dependencywalker.com/">dependency walker</a> to find which are needed.</p>
 <p>The batch file hereafter creates a folder on the building machine that will contain all the needed files in my case (it might be different in your case).</p>
-<pre class="brush: bash; collapse: true; light: false; title: ; toolbar: true; notranslate">
+<pre class="brush: bash; collapse: true; light: false; toolbar: true; notranslate">
 rmdir c:\myapp /Q /S
 mkdir c:\myapp
 mkdir c:\myapp\iconengines
