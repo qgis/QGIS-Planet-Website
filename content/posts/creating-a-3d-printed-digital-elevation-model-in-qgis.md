@@ -12,4 +12,4 @@ languages: ["en_gb"]
 available_languages: ["en_gb"]
 ---
 
-From a digital elevation model to a physical 3D print: preparing terrain in QGIS and exporting it for slicing.
+Turn Welsh 1 m lidar into a 3D-printable STL with QGIS and the DEMto3D plugin: a 1:10,000 model of hillside in Eryri (Snowdonia), with every size setting in the plugin explained.

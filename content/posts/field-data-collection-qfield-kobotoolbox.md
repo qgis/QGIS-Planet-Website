@@ -7,7 +7,7 @@ draft: "false"
 showcase: "planet"
 subscribers: ["technicalgis"]
 author: "TechnicalGIS"
-tags: ["qgis", "python", "spatial analysis", "field data collection", "xlsform", "kobotoolbox", "odk", "qfield", "geopackage", "damage assessment", "disaster response", "copernicus ems", "openstreetmap", "valencia"]
+tags: ["qgis", "python", "spatial analysis", "hydrology", "field data collection", "xlsform", "kobotoolbox", "odk", "qfield", "geopackage", "damage assessment", "disaster response", "copernicus ems", "openstreetmap", "valencia"]
 languages: ["en_gb"]
 available_languages: ["en_gb"]
 ---

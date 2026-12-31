@@ -7,7 +7,7 @@ draft: "false"
 showcase: "planet"
 subscribers: ["technicalgis"]
 author: "TechnicalGIS"
-tags: ["qgis", "dem", "elevation", "copernicus dem", "raster", "build virtual raster", "pyqgis"]
+tags: ["qgis", "data sources", "dem", "elevation", "copernicus dem", "raster", "build virtual raster", "pyqgis"]
 languages: ["en_gb"]
 available_languages: ["en_gb"]
 ---

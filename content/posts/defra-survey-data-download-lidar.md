@@ -7,7 +7,7 @@ draft: "false"
 showcase: "planet"
 subscribers: ["technicalgis"]
 author: "TechnicalGIS"
-tags: ["qgis", "remote sensing", "lidar", "defra", "environment agency", "england", "dtm", "dsm", "point cloud", "laz", "hillshade", "open government licence"]
+tags: ["qgis", "remote sensing", "data sources", "lidar", "defra", "environment agency", "england", "dtm", "dsm", "point cloud", "laz", "hillshade", "open government licence"]
 languages: ["en_gb"]
 available_languages: ["en_gb"]
 ---

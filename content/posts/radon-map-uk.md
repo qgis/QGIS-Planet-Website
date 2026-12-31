@@ -7,7 +7,7 @@ draft: "false"
 showcase: "planet"
 subscribers: ["technicalgis"]
 author: "TechnicalGIS"
-tags: ["qgis", "spatial analysis", "python", "radon", "british geological survey", "ukhsa", "postcodes", "geopandas", "open data", "british national grid"]
+tags: ["qgis", "spatial analysis", "python", "geology", "radon", "british geological survey", "ukhsa", "postcodes", "geopandas", "open data", "british national grid"]
 languages: ["en_gb"]
 available_languages: ["en_gb"]
 ---
